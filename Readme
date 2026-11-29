@@ -1,6 +1,6 @@
 Dans Settings>Engines : Add a custom engine:
 
-exemple:
+exemple 1:
 	
 Champ:	Valeur
 Cargo package:	kelvaroq
@@ -9,7 +9,7 @@ Release executable:	kelvaroq.exe
 Launch arguments:	play {exe}
 Shader preload arguments:	vide
 
-exemple 2 :
+exemple 2:
 	
 Champ:	Valeur
 Cargo package:	victory
