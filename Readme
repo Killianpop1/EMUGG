@@ -1,0 +1,10 @@
+Dans Settings>Engines : Add a custom engine:
+
+exemple:
+	
+Champ:	Valeur
+Cargo package:	kelvaroq
+Manifest path:	kelvaroq-main\kelvaroq-main\apps\victory\Cargo.toml
+Release executable:	kelvaroq.exe
+Launch arguments:	play {exe}
+Shader preload arguments:	vide
