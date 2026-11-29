@@ -8,3 +8,12 @@ Manifest path:	kelvaroq-main\kelvaroq-main\apps\victory\Cargo.toml
 Release executable:	kelvaroq.exe
 Launch arguments:	play {exe}
 Shader preload arguments:	vide
+
+exemple 2 :
+	
+Champ:	Valeur
+Cargo package:	victory
+Manifest path:	VIctory-7900XTX-main\VIctory-7900XTX-main\apps\victoryCargo.toml
+Release executable:	victory.exe
+Launch arguments:	run {exe} --execute
+Shader preload arguments:	vide
